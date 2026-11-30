@@ -51,6 +51,13 @@ if (!Array.isArray(books)) {
     ];
 }
 
+// Normalize existing books.
+// If a book does not have a priority, assign "Medium".
+books = books.map(book => ({
+    ...book,
+    priority: book.priority || "Medium"
+}));
+
 function saveData() {
     localStorage.setItem(STORAGE_KEYS.books, JSON.stringify(books));
     localStorage.setItem(STORAGE_KEYS.records, JSON.stringify(records));
@@ -296,16 +303,16 @@ function openAddBookModal() {
         { name: "isbn", label: "ISBN", required: true, placeholder: "ISBN number" },
         { name: "category", label: "Category", required: true, placeholder: "e.g. Science" },
         {
-           name: "priority",
-           label: "Book Priority",
-           type: "select",
-           required: true,
-           value: "Medium",
-           options: [
+            name: "priority",
+            label: "Book Priority",
+            type: "select",
+            required: true,
+            value: "Medium",
+            options: [
                 { value: "High", label: "High" },
                 { value: "Medium", label: "Medium" },
                 { value: "Low", label: "Low" }
-           ]
+            ]
         },
         { name: "total", label: "Total copies", type: "number", required: true, min: 1, step: 1, value: 1, hint: "Enter the total number of physical copies." }
     ], "Add Book", values => {
@@ -317,13 +324,13 @@ function openAddBookModal() {
         }
 
         books.push({
-           id: nextId(books),
-           title: values.title.trim(),
-           author: values.author.trim(),
-           isbn,
-           category: values.category.trim(),
-           priority: values.priority || "Medium",
-           total: Number(values.total)
+            id: nextId(books),
+            title: values.title.trim(),
+            author: values.author.trim(),
+            isbn,
+            category: values.category.trim(),
+            priority: values.priority || "Medium",
+            total: Number(values.total)
         });
 
         saveData();
@@ -822,7 +829,6 @@ function initialise() {
 }
 
 initialise();
-
 
 function validateTask(taskName, description, dueDate) {
 
