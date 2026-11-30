@@ -295,6 +295,18 @@ function openAddBookModal() {
         { name: "author", label: "Author", required: true, placeholder: "Author name" },
         { name: "isbn", label: "ISBN", required: true, placeholder: "ISBN number" },
         { name: "category", label: "Category", required: true, placeholder: "e.g. Science" },
+        {
+           name: "priority",
+           label: "Book Priority",
+           type: "select",
+           required: true,
+           value: "Medium",
+           options: [
+                { value: "High", label: "High" },
+                { value: "Medium", label: "Medium" },
+                { value: "Low", label: "Low" }
+           ]
+        },
         { name: "total", label: "Total copies", type: "number", required: true, min: 1, step: 1, value: 1, hint: "Enter the total number of physical copies." }
     ], "Add Book", values => {
         const isbn = values.isbn.trim();
@@ -305,12 +317,13 @@ function openAddBookModal() {
         }
 
         books.push({
-            id: nextId(books),
-            title: values.title.trim(),
-            author: values.author.trim(),
-            isbn,
-            category: values.category.trim(),
-            total: Number(values.total)
+           id: nextId(books),
+           title: values.title.trim(),
+           author: values.author.trim(),
+           isbn,
+           category: values.category.trim(),
+           priority: values.priority || "Medium",
+           total: Number(values.total)
         });
 
         saveData();
@@ -525,6 +538,7 @@ function renderBooks() {
                     <p class="book-author">by ${escapeHTML(book.author)}</p>
                     <div class="book-meta">
                         <span>Category <strong>${escapeHTML(book.category)}</strong></span>
+                        <span>Priority <strong>${escapeHTML(book.priority || "Medium")}</strong></span>
                         <span>ISBN <strong>${escapeHTML(book.isbn)}</strong></span>
                         <span>Copies <strong>${available} available / ${book.total} total</strong></span>
                         ${pending ? `<span>Reservation <strong>${escapeHTML(pending.borrower)}</strong></span>` : ""}
