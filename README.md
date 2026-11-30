@@ -1,110 +1,113 @@
-# Library Management System
+Library Management System
 
-## Project Overview
+Project Overview
 
-The Library Management System is a simple web-based application
-developed as a continuous project for Software Configuration
-Management (SCM).
+The Library Management System is a simple web-based application developed as a continuous project for the Software Configuration Management (SCM) practical.
 
-The system allows users to manage books in a library.
+The application allows users to manage library books, track borrowing and returning activities, and search and filter the book collection.
 
-## Objectives
+Objectives
 
-- Develop a basic web-based application.
-- Practise Git version control.
-- Use GitHub for team collaboration.
-- Implement feature branches and Pull Requests.
-- Maintain project documentation and testing records.
+* Develop a basic web-based application.
+* Practise Git version control.
+* Use GitHub for team collaboration.
+* Implement feature branches and Pull Requests.
+* Perform code reviews and resolve merge conflicts.
+* Maintain project documentation and testing records.
 
-## Features
+Features
 
-- Add new books.
-- View the book collection.
-- Borrow books.
-- Return borrowed books.
-- Remove books.
-- Search books by title or author.
-- View total, available, and borrowed book counts.
+* Add new books.
+* View the book collection.
+* Borrow books.
+* Return borrowed books.
+* Remove books.
+* Search books by title, author, ISBN, or category.
+* Filter books by availability.
+* Track available and borrowed book copies.
+* View total, available, and borrowed book counts.
+* Manage library records.
 
-## Technologies Used
+Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript
-- Git
-- GitHub
-- Visual Studio Code
+* HTML5
+* CSS3
+* JavaScript
+* Git
+* GitHub
+* Visual Studio Code
 
-## Project Structure
+Project Structure
 
-    scm-project/
-    ├── README.md
-    ├── docs/
-    │   └── project-plan.md
-    ├── src/
-    │   ├── index.html
-    │   ├── style.css
-    │   └── script.js
-    ├── tests/
-    │   └── test-cases.md
-    └── .gitignore
+scm-project/
+├── README.md
+├── docs/
+│   ├── project-plan.md
+│   ├── scm-record.md
+│   └── final-test-report.md
+├── src/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+├── tests/
+│   └── test-cases.md
+└── .gitignore
 
-## How to Run
+How to Run
 
 1. Clone the repository.
 2. Open the project folder in Visual Studio Code.
 3. Open src/index.html in a web browser.
 4. Add books and test the available features.
 
-## Team Roles
+Team Roles
 
-| Student | Role | Responsibility |
-|---|---|---|
-| Tharsigan Gnanasekar | SCM Lead | Repository and branch management |
-| Thamanja Nanthakumaran | Developer | HTML structure and book form |
-| Sharanjaa Senthuran | Developer | CSS styling |
-| Ananthy Umapatheeswaran | Developer | JavaScript functionality |
-| Sivasubramaniam Sivaroopana | Reviewer/Tester | Testing and code review |
+Student	Role	Responsibility
+Tharsigan Gnanasekar	SCM Lead	Repository and branch management
+Thamanja Nanthakumaran	Developer	HTML structure and book form
+Sharanjaa Senthuran	Developer	CSS styling
+Ananthy Umapatheeswaran	Developer	JavaScript functionality
+Sivasubramaniam Sivaroopana	Reviewer/Tester	Testing and code review
 
-Replace the student labels with the actual team members' names.
+SCM Workflow
 
-## SCM Workflow
+The team followed the Software Configuration Management workflow:
 
 1. Clone the shared repository.
-2. Create a feature branch.
-3. Make code changes.
-4. Commit changes with meaningful messages.
-5. Push the feature branch to GitHub.
-6. Create a Pull Request.
-7. Review and merge approved changes.
+2. Create feature branches for individual changes.
+3. Implement and test changes.
+4. Commit changes using meaningful commit messages.
+5. Push feature branches to GitHub.
+6. Create Pull Requests.
+7. Assign reviewers and conduct code reviews.
+8. Address review feedback.
+9. Approve and merge Pull Requests.
+10. Maintain SCM records and version baselines.
 
-## Current Limitations
+Current Limitations
 
-- Book information is stored in browser memory.
-- Data is lost when the page is refreshed.
-- The application does not use a database.
-- There is no user authentication.
+* Book information is stored in browser memory.
+* Data may be lost when the page is refreshed.
+* The application does not use a database.
+* There is no user authentication.
 
 These limitations can be addressed in future development.
-<<<<<<< HEAD
 
-=======
->>>>>>> feature/CR-02-ui-update
-## Current Development Status
+Development Status
 
-Initial version completed.
+The initial development and SCM activities have been completed.
 
-<<<<<<< HEAD
-Version: 0.1.0
+* Current Version: 1.0.0
+* Final Baseline ID: BL-02
+* Baseline Status: Final
+* Version Tag: v1.0.0
 
-## Selected System Features
+The final baseline includes the approved changes, project documentation, and testing records.
 
-- Book collection management
-- Add and manage book details
-- Search books by title, author, ISBN, and category
-- Filter books by availability
-- Track available and borrowed book copies
-- Manage library records
-=======
-Version: 0.1.0
->>>>>>> feature/CR-02-ui-update
+Future Improvements
+
+* Integrate a database for permanent data storage.
+* Implement user authentication.
+* Introduce administrator and librarian roles.
+* Improve the user interface.
+* Add advanced reporting and library analytics.
