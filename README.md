@@ -110,4 +110,4 @@ Future Improvements
 * Implement user authentication.
 * Introduce administrator and librarian roles.
 * Improve the user interface.
-* Add advanced reporting and library analytics.
+* Add advanced reporting and library analytics. 
